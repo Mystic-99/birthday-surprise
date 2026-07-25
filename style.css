@@ -1,0 +1,578 @@
+body {
+
+    margin:0;
+
+    height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:
+    radial-gradient(circle,#40e0d0,#008b8b,#003b46);
+
+    font-family:Arial;
+
+    overflow:hidden;
+
+}
+
+
+/* HOME CARD */
+
+.card {
+
+    width:650px;
+
+    min-height:500px;
+
+    padding:60px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    text-align:center;
+
+
+    background:rgba(255,255,255,0.12);
+
+    backdrop-filter:blur(20px);
+
+    border-radius:45px;
+
+
+    box-shadow:
+    0 0 60px rgba(64,224,208,0.6);
+
+    animation:appear 1s ease;
+
+}
+
+
+
+
+h1 {
+
+    font-size:55px;
+
+    color:white;
+
+    letter-spacing:3px;
+
+
+    text-shadow:
+    0 0 20px #40e0d0,
+    0 0 40px #40e0d0;
+
+}
+
+
+
+#birthdayName {
+
+    display:inline-block;
+
+    width:100%;
+
+    height:60px;
+
+    line-height:60px;
+
+    font-size:45px;
+
+    color:#bffff8;
+
+    transition:.8s;
+
+
+    text-shadow:
+    0 0 20px turquoise;
+
+}
+
+
+
+.fade {
+
+    opacity:0;
+
+    transform:translateY(-15px);
+
+}
+
+
+
+
+/* BUTTONS */
+
+
+.buttons {
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:30px;
+
+    margin-top:50px;
+
+}
+
+
+
+button {
+
+    width:200px;
+
+    min-height:70px;
+
+    padding:15px;
+
+
+    border-radius:30px;
+
+
+    font-size:18px;
+
+    cursor:pointer;
+
+
+    background:
+    rgba(255,255,255,0.18);
+
+
+    backdrop-filter:blur(10px);
+
+
+    border:2px solid rgba(64,224,208,.8);
+
+
+    color:white;
+
+
+    transition:.3s;
+
+
+    box-shadow:
+    0 0 20px rgba(64,224,208,.5);
+
+}
+
+
+
+
+button:hover {
+
+    transform:
+    translateY(-5px)
+    scale(1.05);
+
+
+    box-shadow:
+    0 0 30px #40e0d0;
+
+}
+
+
+
+
+/* FLOATING HEARTS */
+
+
+.hearts span {
+
+    position:absolute;
+
+    font-size:25px;
+
+    opacity:.35;
+
+    animation:float 8s infinite;
+
+}
+
+
+
+.hearts span:nth-child(1){
+
+    left:10%;
+    animation-delay:0s;
+
+}
+
+
+.hearts span:nth-child(2){
+
+    left:25%;
+    animation-delay:2s;
+
+}
+
+
+.hearts span:nth-child(3){
+
+    left:40%;
+    animation-delay:4s;
+
+}
+
+
+.hearts span:nth-child(4){
+
+    left:60%;
+    animation-delay:1s;
+
+}
+
+
+.hearts span:nth-child(5){
+
+    left:75%;
+    animation-delay:3s;
+
+}
+
+
+.hearts span:nth-child(6){
+
+    left:90%;
+    animation-delay:5s;
+
+}
+
+
+
+
+@keyframes float {
+
+
+from {
+
+    bottom:-50px;
+
+    opacity:0;
+
+}
+
+
+50% {
+
+    opacity:.5;
+
+}
+
+
+to {
+
+    bottom:110%;
+
+    opacity:0;
+
+}
+
+
+}
+
+
+
+
+/* MESSAGE PAGE */
+
+
+.messagePage {
+
+    display:none;
+
+    width:90%;
+
+    height:85vh;
+
+    overflow-y:auto;
+
+    padding:20px;
+
+}
+
+
+
+.messageBox {
+
+
+    max-width:900px;
+
+    margin:auto;
+
+
+    padding:50px;
+
+
+    background:
+    rgba(255,255,255,.12);
+
+
+    backdrop-filter:blur(20px);
+
+
+    border-radius:40px;
+
+
+    color:white;
+
+
+    font-size:20px;
+
+    line-height:1.8;
+
+
+    box-shadow:
+    0 0 60px rgba(64,224,208,.6);
+
+}
+
+
+
+
+.messageBox h2 {
+
+
+    text-align:center;
+
+
+    color:white;
+
+
+    text-shadow:
+    0 0 20px #40e0d0;
+
+}
+
+
+
+
+/* BACK BUTTON */
+
+
+.back {
+
+
+    position:fixed;
+
+    top:30px;
+
+    left:30px;
+
+
+    width:120px;
+
+    height:50px;
+
+
+    font-size:18px;
+
+}
+
+
+
+
+#typedMessage {
+
+    white-space:pre-line;
+
+}
+
+
+
+/* CURRENT MYLES */
+
+
+.current {
+
+
+    background:
+    rgba(64,224,208,.15);
+
+
+    border-left:
+    5px solid #40e0d0;
+
+
+    padding:25px;
+
+
+    border-radius:25px;
+
+
+    margin-bottom:40px;
+
+
+    color:white;
+
+
+    box-shadow:
+    0 0 30px rgba(64,224,208,.5);
+
+
+}
+
+
+
+
+.current::before {
+
+
+    content:"💎 CURRENT MYLES";
+
+
+    display:block;
+
+
+    font-size:22px;
+
+
+    margin-bottom:15px;
+
+
+    color:#40e0d0;
+
+
+}
+
+
+
+
+/* YOUNGER MYLES */
+
+
+.young {
+
+
+    background:
+    rgba(255,120,200,.12);
+
+
+    border-left:
+    5px solid #ff7ac8;
+
+
+    padding:30px;
+
+
+    border-radius:25px;
+
+
+    color:#fff0fa;
+
+
+    box-shadow:
+    0 0 35px rgba(255,120,200,.4);
+
+
+}
+
+
+
+
+.young::before {
+
+
+    content:"💖 YOUNGER MYLES";
+
+
+    display:block;
+
+
+    font-size:22px;
+
+
+    margin-bottom:15px;
+
+
+    color:#ff9bd5;
+
+
+}
+
+
+
+
+@keyframes appear {
+
+
+from {
+
+    opacity:0;
+
+    transform:scale(.8);
+
+}
+
+
+to {
+
+    opacity:1;
+
+    transform:scale(1);
+
+}
+
+
+}
+
+
+
+.robloxButton {
+
+    position:fixed;
+
+    right:40px;
+
+    top:50%;
+
+    transform:translateY(-50%);
+
+
+    width:180px;
+
+    height:70px;
+
+
+    background:rgba(255,255,255,.15);
+
+    border:2px solid #40e0d0;
+
+    backdrop-filter:blur(15px);
+
+
+}
+
+
+
+.gallery {
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:25px;
+
+    margin-top:30px;
+
+}
+
+
+
+.gallery img {
+
+    width:100%;
+
+    border-radius:25px;
+
+    box-shadow:
+    0 0 25px rgba(64,224,208,.5);
+
+}

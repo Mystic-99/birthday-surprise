@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Happy Birthday ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="hearts">
+    <span>💗</span>
+    <span>💕</span>
+    <span>💖</span>
+    <span>💗</span>
+    <span>💞</span>
+    <span>✨</span>
+    <span>💓</span>
+</div>
+
+
+<!-- HOME SCREEN -->
+
+<button class="robloxButton" onclick="openRoblox()">
+    🎮 Roblox Memories
+</button>
+
+<div class="card" id="home">
+
+    <h1>
+        Happy Birthday
+        <br>
+        <span id="birthdayName">My Sweet Girl ❤️</span>
+    </h1>
+
+
+    <div class="buttons">
+
+        <button onclick="openLong()" class="long">
+            Long 😌
+        </button>
+
+
+        <button onclick="openShort()" class="short">
+            Short 👌
+        </button>
+    </div>
+
+</div>
+
+
+
+<!-- LONG MESSAGE SCREEN -->
+
+<div class="messagePage" id="messagePage">
+
+    <button class="back" onclick="goBack()">
+        ← Back
+    </button>
+
+
+    <div class="messageBox">
+
+        <h2>
+            💎 Take your time 💎
+        </h2>
+
+
+        <div id="typedMessage"></div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
+
+<!-- SHORT MESSAGE SCREEN -->
+
+<div class="messagePage" id="shortPage">
+
+    <button class="back" onclick="closeShort()">
+        ← Back
+    </button>
+
+
+    <div class="messageBox shortBox">
+
+        <h2>
+            🎂 Happy Birthday My Love 💙
+        </h2>
+
+
+        <p id="shortMessage"></p>
+
+    </div>
+
+</div>
+
+
+<!-- ROBLOX MEMORY SCREEN -->
+
+<div class="messagePage" id="robloxPage">
+
+    <button class="back" onclick="closeRoblox()">
+        ← Back
+    </button>
+
+
+    <div class="messageBox">
+
+        <h2>
+            🎮 Sorry I don't have all of them but these ones I tresured 💙
+        </h2>
+
+
+        <div class="gallery">
+
+            <img src="Images/Snapchat-203833172.jpg">
+            <img src="Images/Snapchat-324807266.jpg">
+            <img src="Images/Snapchat-823295644.jpg">
+            <img src="Images/Snapchat-1806487531.jpg">
+
+        </div>
+
+
+    </div>
+
+</div>
